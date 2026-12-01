@@ -1,5 +1,9 @@
 # W'xOps Core Documentation
 
+> [!IMPORTANT]
+> **Archived 2026-12-01.** W'xOps Core is no longer developed; it continues as [PerAuth](https://github.com/wxops-idp/PerAuth) (SCM identity and Kubernetes access)
+> and [DARPlane](https://github.com/wxops-idp/DARPlane) (the application plane). What moved where: [the archive handoff](../development-docs/archive-handoff.md).
+
 W'xOps Core publishes platform APIs as Crossplane v2 composite resources: Git hosting, identities, PostgreSQL clusters and databases, and tenant applications
 with Darlane workspaces. You declare one resource, and Crossplane keeps everything behind it reconciled.
 

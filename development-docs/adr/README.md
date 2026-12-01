@@ -5,6 +5,12 @@ so the reasoning behind a decision stays discoverable independent of anyone's me
 
 **Template:** [`TEMPLATE.md`](TEMPLATE.md) — copy it, don't start from a blank page.
 
+> [!IMPORTANT]
+> **Archived 2026-12-01.** W'xOps Core is no longer developed; it continues as [PerAuth](https://github.com/wxops-idp/PerAuth) (SCM identity and Kubernetes access)
+> and [DARPlane](https://github.com/wxops-idp/DARPlane) (the application plane). What moved where: [the archive handoff](../archive-handoff.md).
+
+Each ADR's status says whether its decision is carried into the successors.
+
 ## Lifecycle
 
 1. **Proposed** — open a

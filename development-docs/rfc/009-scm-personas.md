@@ -2,6 +2,8 @@
 
 ## Status
 <!-- Draft | In review | Accepted | Declined | Withdrawn | Implemented — and the GitHub issue that carries the discussion, e.g. "Draft · #42" -->
+**Archived 2026-12-01 with W'xOps Core** — see [what moves where](../archive-handoff.md). **Not finished** beyond Phases 1–4. Continues as PerAuth's core: `XPersona` with its bindings, and `XPolicy` rendered as a ValidatingAdmissionPolicy or a Kyverno policy.
+
 Implemented (Phases 1–4, with 2b) — Phases 1–3 shipped in `release-2026-11-04` after the [acceptance run](#spike-and-acceptance-results-2026-11-04);
 Phase 4 (`Deny` by default, owner mapping, scope per template, `env-gate`, temporary exemptions) ships in `release-2026-11-09`, proven in the sandbox.
 Rewritten 2026-10-24: the persona file and its CI compiler are replaced by three `auth.wxops.cloud` kinds. Open: Phases 5–7, the ADRs. Kyverno's high

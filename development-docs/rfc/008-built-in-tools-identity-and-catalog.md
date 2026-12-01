@@ -2,6 +2,8 @@
 
 ## Status
 <!-- Draft | In review | Accepted | Declined | Withdrawn | Implemented — and the GitHub issue that carries the discussion, e.g. "Draft · #42" -->
+**Archived 2026-12-01 with W'xOps Core** — see [what moves where](../archive-handoff.md). **Not finished** — never built. One login per tool continues as PerAuth's `XDexClient`; the workspace and the catalog are not carried for now.
+
 Draft — rewritten 2026-11-08: one tenant kind, `XWorkspace`, renders each tool's **native** objects for a tenant namespace from a platform-owned
 `XWorkspaceClass`, instead of the platform team writing them by hand per team. The 2026-10-24 draft's rule "no W'xOps kind per tool" holds in its intent —
 no tool's fields are mirrored on the tenant's claim — and its tool-by-tool facts (logins, defaults, OpenBao bootstrap, the catalog) carry over below. That

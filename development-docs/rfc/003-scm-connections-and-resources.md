@@ -2,6 +2,8 @@
 
 ## Status
 <!-- Draft | In review | Accepted | Declined | Withdrawn | Implemented — and the GitHub issue that carries the discussion, e.g. "Draft · #42" -->
+**Archived 2026-12-01 with W'xOps Core** — see [what moves where](../archive-handoff.md). **Not finished** beyond the implemented phases. PerAuth keeps `XScmConnection`, read-only; repositories, teams and OAuth-app management are not carried.
+
 Implemented (Phases 1–2, 4–5)
 
 > [!NOTE]

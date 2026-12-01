@@ -2,6 +2,8 @@
 
 ## Status
 <!-- Draft | In review | Accepted | Declined | Withdrawn | Implemented — and the GitHub issue that carries the discussion, e.g. "Draft · #42" -->
+**Archived 2026-12-01 with W'xOps Core** — see [what moves where](../archive-handoff.md). Finished. `XApp` continues in DARPlane, redesigned around the twin; `XDatabase` and `XDatabaseCluster` are dropped.
+
 Implemented — shipped in `release-2026-11-12`, closed 2026-11-13; drafted 2026-11-05. Builds on [RFC-009](009-scm-personas.md) (personas, bindings, the policy
 templates) and takes over what [RFC-005](005-git-mapped-authorization.md) left for the tenant kinds. Group, scope and field ownership are decided in
 [ADR-005](../adr/005-kind-ownership-scope-and-naming.md), and the environment is chosen per app (§2b). `release-2026-11-12` ships the new kinds (Phases 2 and

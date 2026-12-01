@@ -1,5 +1,9 @@
 # W'xOps Core — Development docs
 
+> [!IMPORTANT]
+> **Archived 2026-12-01.** W'xOps Core is no longer developed; it continues as [PerAuth](https://github.com/wxops-idp/PerAuth) (SCM identity and Kubernetes access)
+> and [DARPlane](https://github.com/wxops-idp/DARPlane) (the application plane). What moved where: [the archive handoff](archive-handoff.md).
+
 Everything about **building, deciding and releasing** W'xOps Core: the decisions that shaped it (ADRs), the proposals still being argued (RFCs), the roadmap,
 the development guide and the release process. The product documentation a platform engineer, a developer or an agent reads to *use* the platform is in
 [`docs/`](../docs/README.md).
