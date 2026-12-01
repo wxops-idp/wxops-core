@@ -2,6 +2,8 @@
 
 ## Status
 <!-- Draft | In review | Accepted | Declined | Withdrawn | Implemented — and the GitHub issue that carries the discussion, e.g. "Draft · #42" -->
+**Archived 2026-12-01 with W'xOps Core** — see [what moves where](../archive-handoff.md). Finished. OpenTofu stays in PerAuth, only for vendor APIs.
+
 Implemented
 
 > [!NOTE]

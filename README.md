@@ -2,6 +2,17 @@
 
 [![Release](https://img.shields.io/github/v/release/wxops-idp/wxops-core?label=release)](https://github.com/wxops-idp/wxops-core/releases)<!-- badges-dynamic-start --> [![Packages](https://img.shields.io/badge/packages-14-blue)](#packages) [![API](https://img.shields.io/badge/API-v1alpha1-orange)](docs/api-reference/status-contract.md#api-version)<!-- badges-dynamic-end --> [![Crossplane](https://img.shields.io/badge/Crossplane-v2.3-blueviolet)](https://docs.crossplane.io/v2.3/) [![License](https://img.shields.io/github/license/wxops-idp/wxops-core)](LICENSE)
 
+> [!IMPORTANT]
+> **This project is archived (2026-12-01) and no longer developed.** Its last release is `release-2026-11-12`. What it proved continues in two smaller,
+> independent projects that share one API group, `wxops.cloud`:
+>
+> | Project | Takes over |
+> |---|---|
+> | **[PerAuth](https://github.com/wxops-idp/PerAuth)** — *Persona Auth* | SCM identity to Kubernetes access: `XScmConnection` (read-only), `XDex*` for Dex, `XPersona` with its bindings, `XPolicy` on ValidatingAdmissionPolicy or Kyverno |
+> | **[DARPlane](https://github.com/wxops-idp/DARPlane)** | the application plane: a twin of a running workload for debugging, feature flags, A/B and QA testing, and AI agents |
+>
+> Databases (`XDatabase`, `XDatabaseCluster`) are not carried. Package by package, RFC by RFC: [what moves where](development-docs/archive-handoff.md).
+
 ***"Ask Kubernetes for a GitHub repository, a PostgreSQL database, or a full application deployment — get a real one back."***
 
 > [!NOTE]

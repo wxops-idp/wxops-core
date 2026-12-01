@@ -2,6 +2,8 @@
 
 ## Status
 <!-- Draft | In review | Accepted | Declined | Withdrawn | Implemented — and the GitHub issue that carries the discussion, e.g. "Draft · #42" -->
+**Archived 2026-12-01 with W'xOps Core** — see [what moves where](../archive-handoff.md). Closed before the archive. The owner label and `owner-seal` continue in PerAuth's `XPolicy`.
+
 Implemented (Phase 1) — closed 2026-11-11. The Platform API roles shipped in `release-2026-11-04`, and the spike ran with `owner-seal`'s Core options built.
 The other phases moved to the RFCs that deliver them ([Rollout Plan](#rollout-plan)). [RFC-010](010-namespaced-tenant-kinds.md) and
 [ADR-005](../adr/005-kind-ownership-scope-and-naming.md) make the tenant kinds namespaced, superseding this RFC's "cluster scope kept" for them. The Argo

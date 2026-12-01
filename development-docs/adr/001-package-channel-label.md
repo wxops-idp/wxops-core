@@ -2,6 +2,8 @@
 
 ## Status
 <!-- Matches spec.docStatus — single source of truth is the YAML, this is for readers -->
+**Archived 2026-12-01 with W'xOps Core** — see [what moves where](../archive-handoff.md). Not carried: each successor ships one package with one version.
+
 Accepted
 
 ## Context

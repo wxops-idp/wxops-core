@@ -1,5 +1,9 @@
 # Solution Matrix — where every idea stands
 
+> [!IMPORTANT]
+> **Archived 2026-12-01.** W'xOps Core is no longer developed; it continues as [PerAuth](https://github.com/wxops-idp/PerAuth) (SCM identity and Kubernetes access)
+> and [DARPlane](https://github.com/wxops-idp/DARPlane) (the application plane). What moved where: [the archive handoff](../archive-handoff.md).
+
 > [!NOTE]
 > **Status: index, kept current by hand.** One row per problem: the chosen answer, where W'xOps is today, and the doc that holds the reasoning. Read a row,
 > then its doc — the row is the claim, the doc is the argument. Row IDs are stable; a retired ID is never reused.

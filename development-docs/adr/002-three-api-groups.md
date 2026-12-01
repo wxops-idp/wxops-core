@@ -2,6 +2,8 @@
 
 ## Status
 <!-- Matches spec.docStatus — single source of truth is the YAML, this is for readers -->
+**Archived 2026-12-01 with W'xOps Core** — see [what moves where](../archive-handoff.md). Superseded in the successors: every project uses the single group `wxops.cloud`.
+
 Accepted
 
 ## Context

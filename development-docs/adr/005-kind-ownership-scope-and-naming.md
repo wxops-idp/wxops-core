@@ -2,6 +2,8 @@
 
 ## Status
 <!-- Matches spec.docStatus — single source of truth is the YAML, this is for readers -->
+**Archived 2026-12-01 with W'xOps Core** — see [what moves where](../archive-handoff.md). Carried in part: `X` plus a noun stays; the group is `wxops.cloud` for every project; the namespaced-owner rule goes to DARPlane.
+
 Accepted — 2026-11-06. Amended 2026-11-10: each kind's group and scope are decided beside its name (decisions 7–11), and `XPolicy` moves to RFC-010's work.
 Amended 2026-11-11: the `XScm*` kinds keep their names (decision 2), so there is no `scm` rename batch. Later the same day: all four renames are built and the old kinds archived
 (see [When names change](#when-names-change)).

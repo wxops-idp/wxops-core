@@ -2,6 +2,13 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## Status: archived (2026-12-01)
+
+W'xOps Core is **archived and no longer developed**. Do not propose or build new features, packages, RFCs or ADRs here. Its successors are
+[PerAuth](https://github.com/wxops-idp/PerAuth) (SCM identity and Kubernetes access) and [DARPlane](https://github.com/wxops-idp/DARPlane) (the application
+plane), both in the single API group `wxops.cloud`; what moves where is in [`development-docs/archive-handoff.md`](development-docs/archive-handoff.md).
+Changes here are limited to archive notes and fixes to the record. The rest of this file describes the repository as it stands, for reference.
+
 ## Architecture
 
 W'xOps Core is the control-plane "brain" of W'xOps, built on **Crossplane v2** combined with **provider-opentofu** and **provider-kubernetes** — not on hand-written controllers. `provider-terraform` is archived in `providers/archive/`, kept for the record only: the `gitea-*` packages it ran are themselves archived (see Packages below), never released, no cluster depends on them. Every active package runs on OpenTofu (`opentofu.upbound.io`), and `tests/invariants.py` enforces it. A prior `kubebuilder` Go controller was **rejected and removed**. Do not reintroduce a from-scratch Go controller.
